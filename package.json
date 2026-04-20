@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-monorepo",
+  "version": "1.0.0",
+  "description": "SDK vs CLI decision guide and reference implementation for Claude Code agentic development",
+  "author": "Nick Krzemienski",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
